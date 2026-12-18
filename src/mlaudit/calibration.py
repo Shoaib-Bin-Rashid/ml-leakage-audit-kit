@@ -170,8 +170,11 @@ def audit_calibration_collapse(
     n = len(probs)
     prob_min = min(probs)
     prob_max = max(probs)
-    mean_p = sum(probs) / n
-    prob_std = math.sqrt(sum((p - mean_p) ** 2 for p in probs) / n)
+    if prob_min == prob_max:
+        prob_std = 0.0
+    else:
+        mean_p = math.fsum(probs) / n
+        prob_std = math.sqrt(math.fsum((p - mean_p) ** 2 for p in probs) / n)
 
     cm = metrics.confusion_matrix
     actual_positives = cm.tp + cm.fn
