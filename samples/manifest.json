@@ -1,0 +1,15 @@
+{
+  "artifact_count": 1,
+  "artifacts": [
+    {
+      "relative_path": "audit_report.md",
+      "sha256": "e63a7e628bb28ba7cbea402266d0f841840663f23327d95bef279ea1231292c8",
+      "size_bytes": 3257
+    }
+  ],
+  "metadata": {
+    "dataset": "synthetic_demo_seed_2026",
+    "generator": "examples/run_synthetic_audit.py"
+  },
+  "schema_version": "1.0"
+}
